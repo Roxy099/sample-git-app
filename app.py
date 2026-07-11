@@ -1,3 +1,8 @@
 import streamlit as st
 
 st.title('campusx')
+
+col1=st.columns(1)[0]
+
+with col1:
+    st.header('campus x is an online plateform')
