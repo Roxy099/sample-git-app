@@ -6,3 +6,8 @@ col1=st.columns(1)[0]
 
 with col1:
     st.header('campus x is an online plateform')
+
+st.header('courses')
+st.subheader('DSMP')
+st.subheader('DAMP')
+st.subheader('DEMP')
