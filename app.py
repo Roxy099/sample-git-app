@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title('campusx')
+st.title('campusx an edtech company')
 
 col1=st.columns(1)[0]
 
