@@ -14,3 +14,9 @@ st.subheader('DEMP')
 st.subheader('DSA')
 
 st.sidebar.title("Menu")
+st.sidebar.markdown("""
+- Contact
+- About
+- Career
+- Login
+""")
