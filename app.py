@@ -12,3 +12,5 @@ st.subheader('DSMP')
 st.subheader('DAMP')
 st.subheader('DEMP')
 st.subheader('DSA')
+
+st.sidebar.title("Menu")
